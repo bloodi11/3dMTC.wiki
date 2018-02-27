@@ -4,6 +4,9 @@ Stworzyć implementację oprogramowania typu [CAM](https://pl.wikipedia.org/wiki
 **Ogólny zarys działania:**
 Aplikacja wczytuje plik o rozszerzeniu [*.obj](https://en.wikipedia.org/wiki/Wavefront_.obj_file), który zawiera w sobie informacje o współrzędnych modelu 3d w postaci wektorów. Następnie mając informację tylko i wyłącznie o współrzędnych modelu, tworzy kod maszynowy dla obrabiarek [CNC](https://pl.wikipedia.org/wiki/Computerized_Numerical_Control) czyli innymi słowy tworzy nowy program zrozumiały dla obrabiarki CNC - tzw. [G Code](https://pl.wikipedia.org/wiki/G_code), który opisuje w jaki sposób ma zachowywać się maszyna by wyciąć w danym materiale pożądany kształt (identyczny jak ten stworzony przez program do modelowania 3d np. Auto Inventor, Blender itd.). Dodatkowe funkcjonalności stanowią podgląd modelu bezpośrednio w tworzonym przez nas oprogramowaniu (wyświetlanie, możliwość obracania w dwóch płaszczyznach), oraz możliwość ręcznej edycji utworzonego kodu maszynowego w celu wprowadzenia poprawek wg. preferencji użytkownika (np. zmiana numeru gniazda narzędziowego [np. gniazdo nr. 5 zawiera nóż a nie gniazdo nr. 1]).
 
+**Preferowane UI:**
+![image](https://ibb.co/i2OhiH)
+
 **Środowisko programistyczne (IDE):**
 QT5 Creator wersja open-source:
 https://www.qt.io/download
