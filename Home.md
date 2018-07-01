@@ -6,8 +6,7 @@ Aplikacja wczytuje plik o rozszerzeniu [*.obj](https://en.wikipedia.org/wiki/Wav
 
 
 **Preferowane UI:**
-![UI](https://ibb.co/fcTQEy)
-https://ibb.co/fcTQEy
+[[https://github.com/bloodi11/3dMTC/blob/master/objcamp.PNG]]
 
 **Środowisko programistyczne (IDE):**
 QT5 Creator wersja open-source:
