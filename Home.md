@@ -1,3 +1,5 @@
+ver. 0.3
+
 **Cel:**
 Stworzyć implementację oprogramowania typu [CAM](https://pl.wikipedia.org/wiki/Komputerowe_wspomaganie_wytwarzania) w języku C++, na licencji GNU General Public License ([GPL](https://pl.wikipedia.org/wiki/GNU_General_Public_License)). 
 
